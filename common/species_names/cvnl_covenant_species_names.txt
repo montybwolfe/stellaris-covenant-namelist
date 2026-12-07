@@ -1,0 +1,812 @@
+HUM = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+MAM = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+REP = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+AVI = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+ART = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+MOL = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+FUN = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+PLANT = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+LITHOID = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+NECROID = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+AQUATIC = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+TOX = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+INF = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
+MACHINE = {
+	cvnl_sangheili = {
+		name = CVNL_SPEC_sangheili
+		plural = CVNL_SPEC_sangheili_pl
+		home_planet = CVNL_SPEC_sangheili_planet
+		home_system = CVNL_SPEC_sangheili_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_orvathan = {
+		name = CVNL_SPEC_orvathan
+		plural = CVNL_SPEC_orvathan_pl
+		home_planet = CVNL_SPEC_orvathan_planet
+		home_system = CVNL_SPEC_orvathan_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ketharim = {
+		name = CVNL_SPEC_ketharim
+		plural = CVNL_SPEC_ketharim_pl
+		home_planet = CVNL_SPEC_ketharim_planet
+		home_system = CVNL_SPEC_ketharim_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_ysmeran = {
+		name = CVNL_SPEC_ysmeran
+		plural = CVNL_SPEC_ysmeran_pl
+		home_planet = CVNL_SPEC_ysmeran_planet
+		home_system = CVNL_SPEC_ysmeran_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_thessuun = {
+		name = CVNL_SPEC_thessuun
+		plural = CVNL_SPEC_thessuun_pl
+		home_planet = CVNL_SPEC_thessuun_planet
+		home_system = CVNL_SPEC_thessuun_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_halvuuren = {
+		name = CVNL_SPEC_halvuuren
+		plural = CVNL_SPEC_halvuuren_pl
+		home_planet = CVNL_SPEC_halvuuren_planet
+		home_system = CVNL_SPEC_halvuuren_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_corvethel = {
+		name = CVNL_SPEC_corvethel
+		plural = CVNL_SPEC_corvethel_pl
+		home_planet = CVNL_SPEC_corvethel_planet
+		home_system = CVNL_SPEC_corvethel_system
+		name_list = "CVNL_COVENANT"
+	}
+	cvnl_dalmeshi = {
+		name = CVNL_SPEC_dalmeshi
+		plural = CVNL_SPEC_dalmeshi_pl
+		home_planet = CVNL_SPEC_dalmeshi_planet
+		home_system = CVNL_SPEC_dalmeshi_system
+		name_list = "CVNL_COVENANT"
+	}
+}
