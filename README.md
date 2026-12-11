@@ -2,22 +2,13 @@ Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=385227825
 
 # Covenant Namelist
 
-A standalone name list for Stellaris 4.6, inspired by the Covenant of the Halo universe. It adds one entry, "Covenant", to the name list selector in empire creation. It changes no gameplay and replaces no vanilla file.
+Brings the Covenant from Halo to Stellaris as a name list. Pick "Covenant" under Name List when you create your empire, and your ships, fleets, armies, planets, and leaders get names like Shadow of Intent, Thel 'Vadam, and High Sanctum. The species and homeworld dice roll Covenant-style names too.
 
-The list mixes canonical Covenant names (ships, fleets, worlds, and leader names from Halopedia) with a large set of original names written in the same tradition. It suits Halo roleplay and any original spiritualist civilisation.
+Canon Halo names are mixed in with plenty of original ones in the same style, so it fits a Halo roleplay run or any devout spiritualist empire. No gameplay changes, no DLC needed, and AI empires won't pick it. Made for Stellaris 4.6.
 
-| Category | Names |
-| --- | --- |
-| Military ships (generic and per class) | 676 |
-| Science, construction, colony, and transport ships | 312 |
-| Defence stations | 106 |
-| Fleets | 125 |
-| Armies | 99, plus a sequential pattern |
-| Planets | 214 |
-| Leaders (given names, surnames, and regnal names) | 517 |
-| Species presets for the random-name buttons | 8 |
+Install by subscribing on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852278251), or copy `descriptor.mod`, `thumbnail.png`, `common`, and `localisation` into a folder under `Documents/Paradox Interactive/Stellaris/mod/` with a matching `.mod` file.
 
-Install by subscribing on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3852278251), or copy `descriptor.mod`, `thumbnail.png`, `common` and `localisation` into a folder under `Documents/Paradox Interactive/Stellaris/mod/` with a matching `.mod` file.
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
 
 Halo is a trademark of Microsoft. This is an unofficial fan-made mod and is not affiliated with or endorsed by Microsoft, Xbox Game Studios, or Halo Studios.
 
