@@ -2,7 +2,7 @@ Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=385227825
 
 # Covenant Namelist
 
-Brings the Covenant from Halo to Stellaris as a name list. Pick "Covenant" under Name List when you create your empire, and your ships, fleets, armies, planets, and leaders get names like Shadow of Intent, Thel 'Vadam, and High Sanctum. The species and homeworld dice roll Covenant-style names too.
+Brings the Covenant from Halo to Stellaris as a name list. Pick "Covenant" under Name List when you create your empire, and your ships, fleets, armies, planets, and leaders get names like Long Night of Solace, Thel 'Vadam, and High Charity. The species and homeworld dice roll Covenant-style names too.
 
 Canon Halo names are mixed in with plenty of original ones in the same style, so it fits a Halo roleplay run or any devout spiritualist empire. No gameplay changes, no DLC needed, and AI empires won't pick it. Made for Stellaris 4.6.
 
